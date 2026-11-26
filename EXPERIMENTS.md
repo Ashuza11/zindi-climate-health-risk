@@ -51,3 +51,8 @@ All scores are OOF CV (StratifiedGroupKFold by village, 5 folds, seed 42) unless
 | 5 | blend trees-equal + spline LR (all 4 equal) | 0.8213 | 0.8206 | 0.8225 | - | LR corr 0.93-0.95 w/ trees but weaker; no gain over trees-equal 0.8213. NOT adopted |
 | 5 | blend trees 0.8 + LR 0.2 / 0.6+0.4 / 0.5+0.5 | 0.8207 / 0.8193 / 0.8185 | | | - | more LR weight = worse. NOT adopted |
 | 5 | full-train refit (100% train, same params/rounds, 3 seeds) of lgb/xgb/cat + equal blend | 0.8213 (CV of same recipe) | | | - | test preds only, no holdout; final picks: sub_cat_full / sub_blend_full |
+| 5 | tuned lgb/xgb/cat (3-model mean) + elevation/slope | 0.8193 | | | - | vs 0.8197 current; no gain |
+| 5 | + lat/lon | 0.8195 | | | - | no gain |
+| 5 | + lat/lon/elevation/slope | 0.8190 | | | - | no gain |
+| 5 | + all 17 climate cols (shallow tuned models) | 0.8178 | | | - | still hurts (xgb -0.005) |
+| 5 | + all climate + geo | 0.8175 | | | - | hurts. Phase 3 rejection holds under tuned models |
