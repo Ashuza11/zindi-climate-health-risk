@@ -1,0 +1,35 @@
+{
+  "lgb": {
+    "learning_rate": 0.03,
+    "n_estimators": 200,
+    "num_leaves": 4,
+    "min_child_samples": 40,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 5.0,
+    "scale_pos_weight": 1.15
+  },
+  "xgb": {
+    "learning_rate": 0.03,
+    "n_estimators": 200,
+    "max_depth": 4,
+    "min_child_weight": 10,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_lambda": 5.0,
+    "scale_pos_weight": 1.3
+  },
+  "cat": {
+    "learning_rate": 0.03,
+    "iterations": 300,
+    "depth": 3,
+    "l2_leaf_reg": 3,
+    "rsm": 1.0,
+    "scale_pos_weight": 1.3
+  },
+  "lr": {
+    "C": 0.3,
+    "n_knots": 12,
+    "scale_pos_weight": 1.5
+  }
+}
