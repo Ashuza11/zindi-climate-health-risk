@@ -1,0 +1,15 @@
+# competition data (Zindi licence: do not redistribute)
+data/
+Data/
+# environment
+.venv/
+__pycache__/
+*.pyc
+# generated outputs (reproducible via README commands)
+subs/
+oof/*.csv
+# tooling / secrets
+.claude/
+.agents/
+.codex/
+.env*
