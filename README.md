@@ -15,10 +15,13 @@ rounds, no early stopping); the final models are then refit on all training rows
 The fold-averaged versions (`sub_cat_0.8198.csv` public 0.8311, `sub_blend_0.8213.csv`
 public 0.8298) differ from the full-train ones on ~1% of labels.
 
+**Best public leaderboard score: 0.8311** (F1 0.8281, AUC 0.8356) with `sub_cat_0.8198.csv`.
+The public leaderboard covers only part of the test set, so model choices were made on OOF CV.
+
 `TargetF1 = (TargetRAUC >= 0.5)` from the same probability vector. The threshold is the
 fixed 0.5; probabilities are never rescaled, rounded or rank-transformed.
 
-## Reproduce (from a clean clone, CPU only, ~5 min)
+## Reproduce
 
 Requires [uv](https://docs.astral.sh/uv/). Put the competition files (`Train.csv`, `Test.csv`,
 `SampleSubmission.csv`, `climate_features.csv`, dictionaries) in `data/`, untouched.
